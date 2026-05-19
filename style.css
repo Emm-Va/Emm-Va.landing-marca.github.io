@@ -1,0 +1,322 @@
+body{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.uno{
+    background-color: rgb(44, 157, 143);
+    padding-bottom: 5px;
+    padding-top: 30px;
+    color:white;
+}
+
+.container{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-gap:10px;
+
+    justify-content: center;
+    align-content: center;
+}
+
+    .box{
+        background-color: rgb(51, 134, 182);
+        color: white;
+    }
+
+
+        #box1{
+            grid-column: 1/5;
+            grid-row: 1/4;
+
+            background-image: 
+                url(img/tortuga.jpg);
+                background-repeat: no-repeat;
+                background-size: cover;
+        }
+            
+            
+            .frase-intro{
+                margin-bottom:25px;
+                margin-top:19%;
+            }
+            .boton{
+                background-color: rgb(74, 64, 145);
+                padding:10px;
+                margin:0% 40% 20% 40%;
+            }
+
+
+
+.dos{
+    padding-top: 50px;
+    padding-bottom: 30px;
+    margin:0px 100px 0px 100px;
+}
+
+.materiales-img{
+    display:grid;
+    grid-template-columns: 0.3fr 1fr 1fr 1fr 1fr 0.3fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-gap:10px;
+    height:200px;
+
+    justify-content: center;
+    align-content: center;
+}
+        #uno{
+            background-image:
+            url(img/botella.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+
+            grid-column: 2/3;
+            grid-row: 1/4;
+            background-color: blanchedalmond;
+        }
+        
+        #dos{
+            background-image:
+            url(img/tapas.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+
+            grid-column: 3/4;
+            grid-row: 1/4;
+            background-color: rgb(26, 119, 71);
+        }
+
+        #tres{
+            background-image:
+            url(img/vidrio.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+
+            grid-column: 4/5;
+            grid-row: 1/4;
+            background-color: blanchedalmond;
+        }
+        
+        #cuatro{
+            background-image:
+            url(img/telas.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+
+            grid-column: 5/6;
+            grid-row: 1/4;
+            background-color: rgb(26, 119, 71);
+        }
+
+.materiales-text{
+    color:white;
+    display:grid;
+    grid-template-columns: 0.3fr 1fr 1fr 1fr 1fr 0.3fr;
+    grid-template-rows: 50px;
+    grid-gap:10px;
+
+    justify-content: center;
+    align-content: center;
+}
+        #cinco{
+            grid-column: 2/3;
+            grid-row: 1/4;
+            background-color: rgb(110, 100, 184);
+        }
+        
+        #seis{
+            grid-column: 3/4;
+            grid-row: 1/4;
+            background-color: rgb(110, 100, 184);
+        }
+
+        #siete{
+            grid-column: 4/5;
+            grid-row: 1/4;
+            background-color: rgb(110, 100, 184);
+        }
+        
+        #ocho{
+            grid-column: 5/6;
+            grid-row: 1/4;
+            background-color: rgb(110, 100, 184);
+        }
+
+
+.tres{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 100px 100px 100px 100px;
+}
+
+    .caja-d{
+        flex-grow: 1;
+        height: 300px;
+        width: 300px;
+        padding: 0 20px 0 20px;
+        align-content: center;
+    }
+
+        .caja-11{
+            background-color:rgb(213, 213, 213);
+        }
+
+        .caja-12{
+            background-color: rgb(213, 213, 213);
+        }
+
+.cuatro{
+    margin-top: 8px;
+    margin-bottom: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    color:white;
+}
+
+    .caja-e{
+        flex-grow: 1;
+        height: 400px;
+        align-content: center;
+    }
+    
+
+        .caja-13{
+            background-color: rgb(44, 157, 143);
+            width: 50px;
+            padding: 0 20px 0 100px;
+        }
+
+        .caja-14{
+            background-image:
+            url(img/transformar.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            padding: 0 0 0 170px;
+        }
+
+.cinco{
+    padding-top: 50px;
+    padding-bottom: 30px;
+    margin:0px 100px 0px 100px;
+}
+
+
+.productos-img{
+    display:grid;
+    grid-template-columns: 0.3fr 1fr 1fr 1fr 1fr 0.3fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-gap:10px;
+    height:200px;
+
+    justify-content: center;
+    align-content: center;
+}
+        #nueve{
+            background-image:
+            url(img/pulsera.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+
+            grid-column: 2/3;
+            grid-row: 1/4;
+            background-color: blanchedalmond;
+        }
+        
+        #diez{
+            background-image:
+            url(img/collar.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+
+            grid-column: 3/4;
+            grid-row: 1/4;
+            background-color: rgb(26, 119, 71);
+        }
+
+        #once{
+            background-image:
+            url(img/aretes.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+
+            grid-column: 4/5;
+            grid-row: 1/4;
+            background-color: blanchedalmond;
+        }
+        
+        #doce{
+            background-image:
+            url(img/llavero.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+
+            grid-column: 5/6;
+            grid-row: 1/4;
+            background-color: rgb(26, 119, 71);
+        }
+
+.productos-text{
+    color:white;
+    display:grid;
+    grid-template-columns: 0.3fr 1fr 1fr 1fr 1fr 0.3fr;
+    grid-template-rows: 50px;
+    grid-gap:10px;
+    margin-bottom: 50px;
+
+    justify-content: center;
+    align-content: center;
+}
+        #trece{
+            grid-column: 2/3;
+            grid-row: 1/4;
+            background-color: rgb(110, 100, 184);
+        }
+        
+        #catorce{
+            grid-column: 3/4;
+            grid-row: 1/4;
+            background-color: rgb(110, 100, 184);
+        }
+
+        #quince{
+            grid-column: 4/5;
+            grid-row: 1/4;
+            background-color: rgb(110, 100, 184);
+        }
+        
+        #dieciseis{
+            grid-column: 5/6;
+            grid-row: 1/4;
+            background-color: rgb(110, 100, 184);
+        }
+
+
+.footer{
+    color:white;
+    background-color:rgb(44, 157, 143);
+    display:grid;
+    grid-template-columns: 0.2fr 1fr 1fr 1fr 0.2fr 1fr 1fr 1fr 0.2fr;
+    grid-template-rows: 20px 20px 20px;
+    grid-gap:10px;
+
+    justify-content: center;
+    align-content: center;
+}
+
+    #fecha{
+        grid-column: 2/3;
+        grid-row:3/4;
+    }
+
+    #simbolo{
+        grid-column: 5/6;
+        grid-row: 3/4;
+    }
+
+    #ig{
+        grid-column: 8/9;
+        grid-row: 3/4;
+    }
+
